@@ -1,6 +1,6 @@
 Welcome to the trabajoIngeSoft wiki!
 -----------
 
-| Identificador | Nombre | Descripcion |
+| Nombre | Codigo | Correo |
 |---------------|--------|-------------|
-|[HU001](HU001)| Enviar propuesta | Como estudiante quiero poder enviar mi propuesta de grado|
+| Juan Diego Londoño | 2220222024 | juan.londono1@estudiantesunibague.edu.co |
